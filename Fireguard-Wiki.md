@@ -62,13 +62,13 @@ Funksjoner:
 
 Diagram som viser:
 
-   Frontend (React Native).
+   Frontend
 
-   Backend (FastAPI med Python).
+   Backend
 
-   Database (Firestore/PostGIS).
+   Database
 
-   CI/CD Pipeline (GitHub Actions).
+   CI/CD Pipeline.
 
 # 4. CI/CD Pipeline
 
